@@ -9,6 +9,8 @@ One swipe / scroll gesture moves exactly one zone, the move animates straight to
 its landing, and you have to swipe again to go to the next zone — a single swipe
 can never skip a zone.
 
+🔗 **Live sandbox: https://dbp-our-zones-sandbox.vercel.app** (redeploys automatically on every push to `main`)
+
 ➡️ **Developers integrating this into the theme: read [HANDOFF.md](./HANDOFF.md).**
 
 ## Run it locally
