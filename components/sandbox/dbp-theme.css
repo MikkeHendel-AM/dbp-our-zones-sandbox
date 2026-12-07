@@ -1,0 +1,121 @@
+/*
+ * Subset of the live DBP theme (new.denblaaplanet.dk dist/main.css) needed by
+ * sandboxed modules. Scoped to .dbp-sandbox so the existing homepage is untouched.
+ * Unlayered on purpose: it must beat Tailwind's `container` utility.
+ */
+
+@font-face {
+  font-family: "Graublau Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/graublau-sans/GraublauSans-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Graublau Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/graublau-sans/GraublauSans-Bold.woff2") format("woff2");
+}
+
+.dbp-sandbox {
+  --dbp-font: "Graublau Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-dark-blue: #091f3f;
+  --color-blue: #0062b0;
+  --color-light-blue: #bfc9df;
+  --color-zone-nordlige-soer: #11b2e8;
+  --color-zone-tropiske-soer: #3ab54a;
+  --color-zone-oceanet: #ef6524;
+  --color-zone-udeomradet: #43bc9e;
+  --container-site: 1728px;
+
+  font-family: var(--dbp-font);
+  letter-spacing: -0.38px;
+  font-size: 20px;
+  line-height: 140%;
+  background: var(--color-dark-blue);
+  color: #fff;
+}
+@media (width >= 48rem) {
+  .dbp-sandbox { letter-spacing: -0.2px; }
+}
+
+/* ── Layout ─────────────────────────────────────────────────────── */
+
+.dbp-sandbox .container {
+  width: 100%;
+  max-width: var(--container-site);
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+@media (width >= 768px) {
+  .dbp-sandbox .container { padding-inline: 32px; }
+}
+
+.dbp-sandbox .grid-layout {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px 16px;
+}
+@media (width >= 768px) {
+  .dbp-sandbox .grid-layout { row-gap: 64px; }
+}
+@media (width >= 1024px) {
+  .dbp-sandbox .grid-layout {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 32px;
+  }
+}
+
+/* ── Type styles ────────────────────────────────────────────────── */
+
+.dbp-sandbox .ts-heading-2 {
+  font-family: var(--dbp-font);
+  letter-spacing: -1.507px;
+  text-box: trim-both cap alphabetic;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 110%;
+}
+@media (width >= 48rem) {
+  .dbp-sandbox .ts-heading-2 { letter-spacing: -1.5px; font-size: 68px; line-height: 103%; }
+}
+
+.dbp-sandbox .ts-zone-name {
+  font-family: var(--dbp-font);
+  text-transform: uppercase;
+  font-variant-numeric: lining-nums proportional-nums;
+  font-feature-settings: "salt" on, "ss01" on;
+  text-box: trim-both cap alphabetic;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 102%;
+}
+@media (width >= 48rem) {
+  .dbp-sandbox .ts-zone-name { font-size: 45px; }
+}
+@media (width >= 80rem) {
+  .dbp-sandbox .ts-zone-name { font-size: 48.82px; }
+}
+
+.dbp-sandbox .ts-body-lg {
+  font-family: var(--dbp-font);
+  letter-spacing: -0.38px;
+  text-box: trim-both cap alphabetic;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 140%;
+}
+@media (width >= 48rem) {
+  .dbp-sandbox .ts-body-lg { letter-spacing: -0.2px; }
+}
+
+.dbp-sandbox .ts-cta {
+  font-family: var(--dbp-font);
+  letter-spacing: -0.019em;
+  text-box: trim-both cap alphabetic;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 130%;
+}

@@ -1,0 +1,10 @@
+/*
+ * our-zones: direction-aware description motion (NEW, not on live).
+ * The controller sets data-zones-dir on the module root. Going up, outgoing
+ * descriptions leave upward and incoming ones arrive from above — a mirror of
+ * the live downward motion (`translate-y-4` → `translate-y-0`).
+ * Must be unlayered (or in a layer after Tailwind utilities) to win.
+ */
+[data-zones-dir="up"] [data-zone-desc][data-active="false"] {
+  translate: 0 -1rem;
+}
